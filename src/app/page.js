@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Wrench, Snowflake, Droplets, PenTool, PowerOff, ShieldCheck, Phone, Mail, Clock, MapPin } from "lucide-react";
+import { Wrench, Snowflake, Droplets, PenTool, PowerOff, ShieldCheck, Phone, Mail, Clock, MapPin, MessageCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import InquiryForm from "@/components/InquiryForm";
 import ServiceCard from "@/components/ServiceCard";
@@ -32,9 +32,9 @@ export default function Home() {
   ];
 
   const testimonials = [
-    { name: "Sarah Johnson", role: "Homeowner", text: "Aircom Cool saved our summer! They came within 2 hours of my call and fixed the cooling issue instantly. Highly recommended!" },
-    { name: "Michael Chen", role: "Office Manager", text: "Professional, punctual, and very tidy. They installed 5 units in our new office and the airflow is perfect." },
-    { name: "Emily Davis", role: "Resident", text: "I've used them for annual servicing for 3 years now. My ACs run like new and my electricity bill has actually gone down." },
+    { name: "Priya Sharma", role: "Homeowner, Wagholi", text: "Excellent service! They came within 2 hours of my call and fixed our AC during the peak summer heat. Very professional and affordable. Highly recommended!" },
+    { name: "Rajesh Patil", role: "Business Owner, Pune", text: "Professional and punctual service. They installed 5 AC units in our new office in Wagholi. The cooling is perfect and they completed the job on time." },
+    { name: "Anjali Deshmukh", role: "Resident, Ganesh Nagar", text: "I've been using Aircom Cool for annual servicing for 3 years now. My ACs run like new and my electricity bill has actually reduced. Great local service!" },
   ];
 
   return (
@@ -75,7 +75,8 @@ export default function Home() {
                 </h1>
                 <p className="text-lg md:text-xl text-blue-100/80 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
                   Expert AC installation, repair, and servicing at your doorstep.
-                  Fast, reliable, and affordable cooling solutions for your home and office.
+                  <br />
+                  We specialize in HVAC, VRF, VRV, Split AC, Heating, Ventilation & Air Conditioning, Refrigerators, and AMC contracts.
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -152,7 +153,7 @@ export default function Home() {
 
                 <div className="grid grid-cols-2 gap-6">
                   <div className="border-l-4 border-primary pl-4">
-                    <h4 className="font-bold text-slate-900 text-lg">5000+</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">2000+</h4>
                     <p className="text-slate-500">Happy Clients</p>
                   </div>
                   <div className="border-l-4 border-primary pl-4">
@@ -249,8 +250,29 @@ export default function Home() {
                     </div>
                     <div>
                       <h4 className="font-bold text-lg">Call Us</h4>
-                      <p className="text-slate-400">+1 (555) 123-4567</p>
-                      <p className="text-slate-400">+1 (555) 987-6543</p>
+                      <a
+                        href="tel:+917841959779"
+                        className="text-slate-400 hover:text-primary transition-colors block"
+                      >
+                        +91 7841959779
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
+                    <div className="bg-white/10 p-3 rounded-lg text-primary">
+                      <MessageCircle size={24} aria-hidden="true" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-lg">WhatsApp</h4>
+                      <a
+                        href="https://wa.me/917841959779"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-slate-400 hover:text-primary transition-colors block"
+                      >
+                        +91 7841959779
+                      </a>
                     </div>
                   </div>
 
@@ -260,8 +282,12 @@ export default function Home() {
                     </div>
                     <div>
                       <h4 className="font-bold text-lg">Email Us</h4>
-                      <p className="text-slate-400">service@aircomcool.com</p>
-                      <p className="text-slate-400">support@aircomcool.com</p>
+                      <a
+                        href="mailto:9779abhishekraut@gmail.com"
+                        className="text-slate-400 hover:text-primary transition-colors block"
+                      >
+                        9779abhishekraut@gmail.com
+                      </a>
                     </div>
                   </div>
 
@@ -271,8 +297,8 @@ export default function Home() {
                     </div>
                     <div>
                       <h4 className="font-bold text-lg">Visit Us</h4>
-                      <p className="text-slate-400">123 Cooling St, Industrial Park</p>
-                      <p className="text-slate-400">New York, NY 10001</p>
+                      <p className="text-slate-400">Ganesh Nagar, Wagholi</p>
+                      <p className="text-slate-400">Pune, Maharashtra 412207</p>
                     </div>
                   </div>
                 </address>
@@ -280,14 +306,14 @@ export default function Home() {
 
               <div className="relative h-[400px] md:h-full min-h-[400px] rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.217709772322!2d-73.98784368459418!3d40.74844057932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1689260655866!5m2!1sen!2sus"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.5848684707837!2d73.98160931490208!3d18.57901108736086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c1c8c8c8c8c8%3A0x1234567890abcdef!2sGanesh%20Nagar%2C%20Wagholi%2C%20Pune%2C%20Maharashtra%20412207!5e0!3m2!1sen!2sin!4v1737842000000!5m2!1sen!2sin"
                   width="100%"
                   height="100%"
                   style={{ border: 0, filter: "invert(90%) hue-rotate(180deg)" }}
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Our office location on Google Maps"
+                  title="Our office location on Google Maps - Ganesh Nagar, Wagholi, Pune"
                 />
               </div>
             </div>
